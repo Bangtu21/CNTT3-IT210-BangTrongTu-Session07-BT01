@@ -1,0 +1,5 @@
+Session07-BT01
+Phần 1:
+- Tên cửa hàng bị null vì tên "name" trong html không trùng với tên field cho nên Spring không map được dẫn đến bị null
+- Ô checkbox trạng thái active kiểu boolean lại không thể hoạt động đúng với thẻ HTML hiện tại tại vì trong html value = "MỞ_CỬA" là sai vì 
+trong java private boolean active; nên Spring chỉ nhận 2 giá trị và true và false cho nên "MỞ_CỬA" là lỗi
